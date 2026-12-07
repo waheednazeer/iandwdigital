@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="I&W Digital — Innovating Tomorrow, Together." />
+  <title>I&W Digital | Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="/js/script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="/index.html" aria-label="I&W Digital home">
+        <img src="/assets/iw-logo.jpeg" alt="I&W Digital — Innovating Tomorrow, Together" />
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="/pages/aboutus.html"><i data-lucide="home"></i><span>About us</span></a>
+        <a class="nav-link" href="/pages/products.html"><i data-lucide="box"></i><span>Products</span></a>
+        <a class="nav-link active" href="/pages/services.html"><i data-lucide="settings"></i><span>Services</span></a>
+        <a class="nav-link" href="/pages/projects.html"><i data-lucide="folder"></i><span>Projects</span></a>
+        <a class="nav-link" href="/pages/contact.html"><i data-lucide="mail"></i><span>Contact Us</span></a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>© <span id="year"></span> I&W Digital</span>
+        <span>All rights reserved.</span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <form class="search-box" id="searchForm" role="search">
+          <i data-lucide="search"></i>
+          <input id="siteSearch" type="search" placeholder="Search anything..." aria-label="Search this page" />
+        </form>
+        <div class="topbar-actions">
+          <button class="icon-button notification-button" type="button" aria-label="Notifications">
+            <i data-lucide="bell"></i><span class="notification-dot">3</span>
+          </button>
+          <div class="profile">
+            <div class="avatar" aria-hidden="true">WN</div>
+            <span>Welcome</span>
+            <i data-lucide="chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero hero-top" id="about">
+        <div class="hero-copy">
+          <p class="eyebrow">WELCOME TO I&W DIGITAL</p>
+          <h1>Thinking... What we do?</h1>
+          <p class="hero-description">We build smart digital experiences that help businesses move forward.</p>
+          <a class="primary-button" href="/pages/products.html">Explore Our Products <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="glow-orb"></div>
+          <div class="floating-tile tile-one"></div><div class="floating-tile tile-two"></div>
+          <div class="laptop">
+            <div class="laptop-screen"><span class="screen-mark">I&amp;W</span><small>Digital</small></div>
+            <div class="laptop-base"></div>
+          </div>
+          <div class="plant"><span></span><span></span><span></span><b></b></div>
+        </div>
+      </section>
+
+
+      <footer class="page-footer" id="contact">
+        <div><strong>I&amp;W Digital</strong><span>Innovating Tomorrow, Together.</span></div>
+        <a href="mailto:hello@iwdigital.example"><i data-lucide="mail"></i> Contact our team</a>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
