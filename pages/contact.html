@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact I&W DIGITAL — email iandwdigital@gmail.com, Islamabad, Pakistan. Send a project inquiry through our contact form." />
+  <title>I&W Digital | Contact Us</title>
+  <link rel="icon" type="image/jpeg" href="../assets/iw-logo.jpeg" />
+  <meta property="og:title" content="I&W Digital | Innovating Tomorrow, Together." />
+  <meta property="og:description" content="Contact I&W DIGITAL — email iandwdigital@gmail.com, Islamabad, Pakistan. Send a project inquiry through our contact form." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="../index.html" aria-label="I&W Digital home">
+        <img src="../assets/iw-logo.jpeg" alt="I&W Digital — Innovating Tomorrow, Together" />
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="../index.html"><i data-lucide="home"></i><span>Home</span></a>
+        <a class="nav-link" href="aboutus.html"><i data-lucide="building"></i><span>About us</span></a>
+        <a class="nav-link" href="products.html"><i data-lucide="box"></i><span>Products</span></a>
+        <a class="nav-link" href="services.html"><i data-lucide="settings"></i><span>Services</span></a>
+        <a class="nav-link" href="process.html"><i data-lucide="list"></i><span>Our Process</span></a>
+        <a class="nav-link" href="team.html"><i data-lucide="users"></i><span>Our Team</span></a>
+        <a class="nav-link" href="projects.html"><i data-lucide="folder"></i><span>Projects</span></a>
+        <a class="nav-link active" href="contact.html"><i data-lucide="mail"></i><span>Contact Us</span></a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>© <span id="year"></span> I&W Digital</span>
+        <span>All rights reserved.</span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <form class="search-box" id="searchForm" role="search">
+          <i data-lucide="search"></i>
+          <input id="siteSearch" type="search" placeholder="Search anything..." aria-label="Search this page" />
+        </form>
+        <div class="topbar-actions">
+          <button class="icon-button notification-button" type="button" aria-label="Notifications">
+            <i data-lucide="bell"></i><span class="notification-dot">3</span>
+          </button>
+          <div class="profile">
+            <div class="avatar" aria-hidden="true">WN</div>
+            <span>Welcome</span>
+            <i data-lucide="chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero hero-top" id="contact-hero">
+        <div class="hero-copy">
+          <p class="eyebrow">CONTACT US</p>
+          <h1>Let's Start a <span>Conversation</span></h1>
+          <p class="hero-description">Have an idea, a project requirement, or a question about our services? We would be happy to hear from you.</p>
+          <a class="primary-button" href="mailto:iandwdigital@gmail.com">Send an Email <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="glow-orb"></div>
+          <div class="floating-tile tile-one"></div><div class="floating-tile tile-two"></div>
+          <div class="laptop">
+            <div class="laptop-screen"><span class="screen-mark">I&amp;W</span><small>Digital</small></div>
+            <div class="laptop-base"></div>
+          </div>
+          <div class="plant"><span></span><span></span><span></span><b></b></div>
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="Contact information">
+        <article class="metric-card metric-blue">
+          <div class="metric-icon"><i data-lucide="mail"></i></div>
+          <h2>Email</h2>
+          <p><a href="mailto:iandwdigital@gmail.com">iandwdigital@gmail.com</a></p>
+        </article>
+        <article class="metric-card metric-purple">
+          <div class="metric-icon"><i data-lucide="phone"></i></div>
+          <h2>Phone</h2>
+          <p><a href="tel:03096273783">0309 6273783</a></p>
+        </article>
+        <article class="metric-card metric-green">
+          <div class="metric-icon"><i data-lucide="map-pin"></i></div>
+          <h2>Location</h2>
+          <p>Islamabad, Pakistan</p>
+        </article>
+        <article class="metric-card metric-orange">
+          <div class="metric-icon"><i data-lucide="building-2"></i></div>
+          <h2>Company</h2>
+          <p>I&amp;W DIGITAL</p>
+        </article>
+      </section>
+
+      <section class="below-fold" id="inquiry">
+        <h2>Project Inquiry Form</h2>
+        <p>Whether you are planning a new website, need custom software, want to explore AI and automation, or have another digital requirement, feel free to contact us.</p>
+
+        <form class="contact-form" action="https://formsubmit.co/iandwdigital@gmail.com" method="post">
+          <input type="hidden" name="_subject" value="New Inquiry from I&W DIGITAL Website" />
+          <label>
+            Full Name
+            <input type="text" name="Full Name" required />
+          </label>
+          <label>
+            Email Address
+            <input type="email" name="Email Address" required />
+          </label>
+          <label>
+            Phone Number (Optional)
+            <input type="tel" name="Phone Number" />
+          </label>
+          <label>
+            Company or Organization (Optional)
+            <input type="text" name="Company or Organization" />
+          </label>
+          <label>
+            Service Required
+            <select name="Service Required" required>
+              <option value="">Select a service</option>
+              <option>Website Development</option>
+              <option>Custom Software Development</option>
+              <option>AI &amp; Automation</option>
+              <option>Mobile App Development</option>
+              <option>UI/UX Design</option>
+              <option>IT Consultancy</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label class="form-full">
+            Project Description
+            <textarea name="Project Description" rows="5" required></textarea>
+          </label>
+          <label class="form-full">
+            Additional Message (Optional)
+            <textarea name="Additional Message" rows="3"></textarea>
+          </label>
+          <button class="primary-button form-full" type="submit">Send Inquiry <i data-lucide="arrow-right"></i></button>
+        </form>
+        <p>Submitting this form sends your inquiry directly to our email: iandwdigital@gmail.com</p>
+      </section>
+
+      <section class="below-fold">
+        <h2>Every great digital solution starts with a conversation.</h2>
+        <p>Let's discuss your idea and explore what's possible.</p>
+      </section>
+
+      <footer class="page-footer" id="contact">
+        <div><strong>I&amp;W Digital</strong><span>Innovating Tomorrow, Together.</span></div>
+        <a href="mailto:iandwdigital@gmail.com"><i data-lucide="mail"></i> Contact our team</a>
+      </footer>
+    </main>
+  </div>
+  <a class="whatsapp-float" href="https://wa.me/923096273783" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i data-lucide="message-circle"></i></a>
+</body>
+</html>

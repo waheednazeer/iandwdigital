@@ -8,7 +8,7 @@ I&W DIGITAL
 
 Tagline:
 
-Turning Ideas Into Digital Reality.
+Innovating Tomorrow, Together.
 
 Brand Personality:
 
