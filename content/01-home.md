@@ -4,7 +4,7 @@
 
 ### Main Heading
 
-Turning Ideas Into Digital Reality.
+Innovating Tomorrow, Together.
 
 ### Subheading
 
@@ -171,4 +171,4 @@ Start a Conversation
 
 **Location:** Pakistan
 
-**Tagline:** Turning Ideas Into Digital Reality.
+**Tagline:** Innovating Tomorrow, Together.

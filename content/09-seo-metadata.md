@@ -4,7 +4,7 @@
 
 Company Name: I&W DIGITAL
 
-Tagline: Turning Ideas Into Digital Reality.
+Tagline: Innovating Tomorrow, Together.
 
 Website Language: English
 

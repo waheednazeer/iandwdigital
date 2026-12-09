@@ -349,3 +349,69 @@ body {
     width: 100%;
     overflow-x: hidden;
 }
+
+/* ===== Contact Form (added for Contact page) ===== */
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  max-width: 820px;
+  margin: 22px auto 10px;
+  text-align: left;
+}
+.contact-form label {
+  display: grid;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+}
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+}
+.contact-form .form-full {
+  grid-column: 1 / -1;
+}
+.contact-form button.form-full {
+  justify-content: center;
+  border: 0;
+  cursor: pointer;
+}
+@media screen and (max-width: 760px) {
+  .contact-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Content Sections (added for Home / About / Services / Products / Projects) ===== */
+.content-section { padding: 30px 5px 8px; }
+.content-section h2 { margin: 0 0 10px; font-size: 24px; color: var(--ink); }
+.content-section p { margin: 0 0 10px; color: var(--muted); font-size: 15px; line-height: 1.65; max-width: 900px; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin: 16px 0 8px; }
+.info-card { padding: 20px 18px; border: 1px solid var(--line); border-radius: 15px; background: white; box-shadow: 0 7px 18px #0a3a770b; }
+.info-card h3 { margin: 0 0 8px; font-size: 17px; color: var(--ink); }
+.info-card p { margin: 0 0 8px; font-size: 14px; }
+.info-card ul { margin: 6px 0 10px; padding-left: 18px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.info-card .metric-icon { width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50%; margin-bottom: 10px; background: #eaf3ff; color: var(--blue); }
+.info-card .metric-icon svg { width: 26px; height: 26px; }
+.simple-list { margin: 6px 0 12px; padding-left: 20px; color: var(--muted); font-size: 15px; line-height: 1.8; }
+
+/* ===== WhatsApp floating button ===== */
+.whatsapp-float { position: fixed; right: 22px; bottom: 22px; z-index: 50; width: 56px; height: 56px; display: grid; place-items: center; border-radius: 50%; background: #25d366; color: white; box-shadow: 0 10px 24px #075e2b45; transition: transform .2s ease, box-shadow .2s ease; }
+.whatsapp-float:hover { transform: translateY(-3px); box-shadow: 0 14px 28px #075e2b55; }
+.whatsapp-float svg { width: 27px; height: 27px; }

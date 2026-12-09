@@ -1,6 +1,6 @@
 # I&W DIGITAL — Website Content
 
-**Tagline:** Turning Ideas Into Digital Reality.
+**Tagline:** Innovating Tomorrow, Together.
 
 ## About This Folder
 
@@ -13,7 +13,7 @@ It is intended for use by the website development team when building the company
 | Detail | Information |
 |---|---|
 | Company Name | I&W DIGITAL |
-| Tagline | Turning Ideas Into Digital Reality. |
+| Tagline | Innovating Tomorrow, Together. |
 | Official Email | iandwdigital@gmail.com |
 | Location | Pakistan |
 | Founders | Ibrahim Khan and Waheed Nazeer |
